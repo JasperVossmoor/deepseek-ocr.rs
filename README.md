@@ -300,3 +300,18 @@ This repository inherits the licenses of its dependencies and the upstream DeepS
 | High (prod broken) | 4 hours |
 | Medium (feature broken) | 1 business day |
 | Low (question) | 3 business days |
+
+
+## Support This Project 💜
+
+If deepseek-ocr.rs helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/JasperVossmoor) |
+| Open Collective | [💚 Donate](https://opencollective.com/deepseek-ocr.rs) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/JasperVossmoor) |
+| Patreon | [🎨 Become a patron](https://patreon.com/JasperVossmoor) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
